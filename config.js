@@ -1,0 +1,2 @@
+// Browser-safe settings only. NEVER put a service_role or secret key here.
+window.APP_CONFIG={SUPABASE_URL:"https://ndylsvwjvlceqsczrvmy.supabase.co",SUPABASE_PUBLISHABLE_KEY:"sb_publishable_rswf7KERY1Ccw6RVkyx8wA_1UruhWvm",FAMILY_ID:"11111111-1111-4111-8111-111111111111"};
